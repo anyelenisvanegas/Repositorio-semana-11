@@ -1,0 +1,48 @@
+describe un modelo básico de datos para una plataforma comunitaria.
+
+Incluye al menos dos entidades. Por ejemplo:
+Causa
+Apoyo
+
+Para cada entidad escribe:
+Nombre de la entidad.
+Campos principales.
+Propósito de la información.
+
+Entidad: Reporte
+
+Campos principales:
+
+id
+
+título
+
+descripción
+
+ubicación
+
+fecha
+
+Propósito: Guardar los reportes realizados por los
+ciudadanos sobre problemas o necesidades de la
+comunidad
+
+Entidad: Usuario
+
+Campos principales:
+
+id
+
+nombre
+
+correo
+
+contraseña
+
+rol
+
+Propósito: Registrar la información de los usuarios
+que ingresan a la plataforma y controlar el acceso
+a sus funciones.
+
+

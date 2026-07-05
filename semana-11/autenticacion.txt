@@ -1,0 +1,26 @@
+explica en 5 a 8 líneas:
+
+Qué es el login en una aplicación
+
+El login es el proceso que permite a un usuario
+ingresar a una aplicación mediante un nombre de
+usuario o correo y una contraseña. Su función es
+verificar la identidad del usuario y darle acceso a su
+cuenta de forma segura.
+
+Por qué algunas rutas deben estar protegidas.
+
+Algunas rutas deben estar protegidas para evitar que
+personas no autorizadas accedan a información o
+funciones importantes. Esto ayuda a mantener la
+seguridad de la plataforma y protege los datos de los
+usuarios
+
+Qué tipo de información no debería exponerse públicamente
+
+No deben exponerse públicamente contraseñas, datos
+personales, correos electrónicos, números de identificacion
+ni información confidencial. Proteger estos datos
+evita problemas de privacidad y posibles usos indebidos
+
+
